@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About | Prabu Thiagarajan</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/"><span class="brand-mark">PT</span><span>Prabu Thiagarajan</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/project">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/word-analyzer">Word Analyzer</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/sentiment-lab">Sentiment Lab</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="page-shell">
+    <div class="container">
+        <div class="page-header">
+            <span class="eyebrow">About me</span>
+            <h1>Curious by nature.<br>Technical by practice.</h1>
+            <p>I’m Prabu Thiagarajan, exploring the intersection of software development, automation and artificial intelligence.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-7">
+                <section class="card content-card h-100">
+                    <h2 class="mb-4">Who I am</h2>
+                    <p class="lead">I enjoy turning complex problems into clear, useful applications.</p>
+                    <p>My interests span Microsoft technologies, Python programming, machine learning and natural language processing. This blog is where I document experiments, lessons and project experiences.</p>
+                    <p>I believe the best way to grow in technology is to build consistently, stay curious and share the process.</p>
+                    <blockquote class="border-start border-4 ps-3 mt-4 mb-0">
+                        <strong>“Learning never stops. Every experiment, project and challenge is an opportunity to grow.”</strong>
+                    </blockquote>
+                </section>
+            </div>
+            <div class="col-lg-5">
+                <section class="card content-card h-100">
+                    <span class="eyebrow">Areas of interest</span>
+                    <div class="d-grid gap-3">
+                        <div class="d-flex align-items-center gap-3"><span class="feature-icon mb-0"><i class="bi bi-braces"></i></span><strong>Python & Flask</strong></div>
+                        <div class="d-flex align-items-center gap-3"><span class="feature-icon mb-0"><i class="bi bi-robot"></i></span><strong>AI & Machine Learning</strong></div>
+                        <div class="d-flex align-items-center gap-3"><span class="feature-icon mb-0"><i class="bi bi-diagram-3"></i></span><strong>Automation & APIs</strong></div>
+                        <div class="d-flex align-items-center gap-3"><span class="feature-icon mb-0"><i class="bi bi-chat-square-text"></i></span><strong>Natural Language Processing</strong></div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer"><div class="container"><span>&copy; 2026 Prabu Thiagarajan</span><span>Built with curiosity and Python</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
